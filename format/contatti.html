@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bar Passione | Contatti</title>
+    <link rel="stylesheet" href="../static/css/base.css">
+    <style>
+        .contact-hero {
+            text-align: center;
+            padding-top: 10rem;
+            padding-bottom: 4rem;
+        }
+
+        .huge-title {
+            font-family: var(--font-serif);
+            font-size: clamp(3rem, 10vw, 10rem);
+            white-space: nowrap;
+            overflow: hidden;
+            border-bottom: 4px solid var(--accent-red);
+            display: inline-block;
+            margin: 2rem 0;
+            padding: 0 2rem;
+            line-height: 1;
+        }
+
+        .grid-container {
+            border: 1px solid var(--border-color);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            margin-bottom: 4rem;
+        }
+
+        .grid-item {
+            padding: 3rem 2rem;
+            text-align: center;
+            border-right: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .grid-item:nth-child(even) {
+            border-right: none;
+        }
+
+        .grid-item h3 {
+            font-family: var(--font-sans);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 1.5rem;
+            color: var(--text-primary);
+        }
+
+        .grid-item p, .grid-item a {
+            font-family: var(--font-sans);
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+        }
+
+        .grid-item.highlight p, .grid-item.highlight a {
+            font-family: var(--font-serif);
+            font-size: 1.8rem;
+            color: var(--text-primary);
+            font-weight: 700;
+        }
+        
+        .grid-footer {
+            grid-column: 1 / -1;
+            padding: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border-color);
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+        }
+
+        .cta-btn {
+            background: transparent;
+            color: var(--text-primary);
+            border: none;
+            font-family: var(--font-sans);
+            font-size: 1.2rem;
+            cursor: pointer;
+            text-decoration: underline;
+            text-decoration-color: var(--accent-red);
+            text-underline-offset: 8px;
+            transition: color 0.3s ease;
+        }
+
+        .cta-btn:hover {
+            color: var(--accent-red);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="nav-links">
+            <a href="../index.html">Menu</a>
+            <a href="about.html">Discover</a>
+        </div>
+        <a href="../index.html" class="logo">B / P</a>
+        <a href="contatti.html" class="reservations-btn">Reservation</a>
+    </header>
+
+    <main class="container">
+        <div class="contact-hero fade-up">
+            <p style="font-size: 0.9rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 1px;">Why wait?<br>Make your reservation now<br>or place an order</p>
+            <h1 class="huge-title">ake a <span class="serif-italic">Reservation</span> No</h1>
+            <p style="font-size: 0.9rem; color: var(--text-secondary); margin: 2rem 0;">or</p>
+            <button class="cta-btn">Place an order.</button>
+        </div>
+
+        <div class="grid-container fade-up" style="animation-delay: 0.2s;">
+            <div class="grid-item" style="grid-column: 1 / 2;">
+                <h3>Open every day</h3>
+            </div>
+            <div class="grid-item" style="grid-column: 2 / -1;">
+                <p>7/7 at lunch and 18.00 — 23.00</p>
+            </div>
+            <div class="grid-item" style="grid-column: 1 / 2; grid-template-columns: repeat(3, 1fr) /* override will apply child layout here */">
+                <h3>Address</h3>
+                <p>Via Roma, 45<br>00100 Roma (RM)</p>
+            </div>
+            <div class="grid-item highlight" style="grid-column: 2 / 3;">
+                <h3>Telephone</h3>
+                <p>06 1234567</p>
+            </div>
+            <div class="grid-item" style="grid-column: 3 / -1;">
+                <h3>Mail</h3>
+                <p>info@barpassione.it</p>
+            </div>
+        </div>
+        
+        <!-- Let's fix the grid layout to match the reference exactly:
+             Row 1: 2 cols
+             Row 2: 3 cols (Address, Telephone, Mail)
+         -->
+    </main>
+    <script src="../static/js/main.js"></script>
+</body>
+</html>
