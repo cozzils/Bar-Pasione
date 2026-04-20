@@ -7,114 +7,52 @@
     <meta name="description" content="Bar Passione è il luogo dove cibo, bevande e idee si fondono. Scopri il nostro locale.">
     <link rel="stylesheet" href="static/css/base.css">
     <style>
-        .hero {
-            height: 100vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            position: relative;
-            padding-top: 5rem;
-        }
-
-        .hero h1 {
-            max-width: 900px;
-            z-index: 2;
-        }
-
-        .hero-images {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            display: flex;
-            justify-content: center;
-            align-items: flex-end;
-            gap: 2rem;
-            z-index: 1;
-            padding: 0 4rem;
-        }
-
-        .hero-img {
-            width: 400px;
-            height: 300px;
-            object-fit: cover;
-            border-radius: 200px 200px 0 0; /* Arche architectural curve */
-            filter: brightness(0.8);
-            transition: filter 0.5s ease, transform 0.5s ease;
-        }
-
-        .hero-img:hover {
-            filter: brightness(1);
-            transform: translateY(-10px);
-        }
-
-        /* Abstract shapes */
-        .shape-circle {
-            position: absolute;
-            left: -10vw;
-            top: 20vh;
-            width: 40vw;
-            height: 40vw;
-            border: 1px solid rgba(255,255,255,0.05);
-            border-radius: 50%;
-            z-index: 0;
-        }
-
-        .shape-star {
-            position: absolute;
-            right: 5vw;
-            top: 30vh;
-            width: 30vw;
-            height: 30vw;
-            background: radial-gradient(circle, rgba(209,18,29,0.05) 0%, rgba(13,7,7,0) 70%);
-            z-index: 0;
-        }
     </style>
 </head>
 <body>
     <header>
+        <a href="index.html" class="logo">Bar Passione</a>
         <div class="nav-links">
-            <a href="index.html">Menu</a>
-            <a href="format/about.html">Discover</a>
+            <a href="index.html" class="active">Home</a>
+            <a href="format/about.html">Scopri</a>
+            <a href="format/team.html">Il Team</a>
+            <a href="format/promozioni.html">Menù</a>
+            <a href="format/contatti.html" class="text-red" style="border: 1px solid var(--accent-red); padding: 0.5rem 1rem; border-radius: 20px;">Prenota</a>
         </div>
-        <a href="index.html" class="logo">
-            <!-- SVG placeholder for seal logo, using text for now -->
-            <span style="border: 1px solid var(--accent-red); color: var(--accent-red); border-radius: 50%; width: 60px; height: 60px; display: inline-flex; align-items: center; justify-content: center; font-size: 0.8rem;">B / P</span>
-        </a>
-        <a href="format/contatti.html" class="reservations-btn">Reservation</a>
     </header>
 
     <main>
         <div class="shape-circle"></div>
         <div class="shape-star"></div>
         
-        <section class="hero container">
-            <h1 class="display-huge fade-up">
-                Where ideas <span class="serif-italic">thrive</span>,<br>
-                where food and drinks <span class="serif-italic">blend</span><br>
-                to become <span class="serif-italic">alive</span>
-            </h1>
-            
-            <div class="hero-images fade-up" style="animation-delay: 0.3s;">
-                <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=800" alt="Special drink preparation" class="hero-img">
-                <img src="https://images.unsplash.com/photo-1551887373-3e51da00adfe?auto=format&fit=crop&q=80&w=800" alt="Gourmet dish" class="hero-img" style="border-radius: 0 0 0 0; width: 450px;">
-                <img src="https://images.unsplash.com/photo-1470337458703-415120a41785?auto=format&fit=crop&q=80&w=800" alt="Bar ambiance" class="hero-img">
+        <section class="hero-fullscreen">
+            <div class="hero-bg">
+                <img src="static/images/interior_bar.png" alt="Bar Passione Locale">
+            </div>
+            <div class="hero-content fade-up" style="animation-delay: 0.3s;">
+                <h1 class="display-huge">
+                    Dove le idee <span class="serif-italic">nascono</span>,<br>
+                    dove cibo e bevande si <span class="serif-italic">fondono</span><br>
+                    per prendere <span class="serif-italic">vita</span>
+                </h1>
+                <p style="color: var(--text-secondary); font-size: 1.2rem; margin-top: 2rem; max-width: 600px; margin-inline: auto;">
+                    Il premium cocktail bar & restaurant per le tue serate indimenticabili. L'eccellenza in ogni sorso.
+                </p>
+                <a href="format/about.html" class="hero-btn">L'esperienza</a>
             </div>
         </section>
 
         <section class="container" style="margin-top: 10rem;">
             <div class="section-divider"></div>
-            <h2 class="display-huge text-red fade-up">Taste the <span class="serif-italic">Passion</span></h2>
+            <h2 class="display-huge text-red fade-up">Assapora la <span class="serif-italic">Passione</span></h2>
             <div style="display: flex; gap: 4rem; justify-content: center; margin-top: 4rem;">
                 <p style="max-width: 400px; font-size: 1.1rem; color: var(--text-secondary);">
-                    Bar Passione non è un semplice locale. È una filosofia. Selezioniamo con cura ogni ingrediente per offrire un'esperienza sensoriale unica, dalle colazioni lente fino ai cocktail serali.
+                    Bar Passione non è soltanto un luogo di incontro, ma una filosofia del vivere bene. Ogni nostro ingrediente viene selezionato con meticolosa cura, collaborando strettamente con piccoli produttori locali per garantirti un'esperienza sensoriale indimenticabile. Dalle colazioni lente della mattina, accarezzate dall'aroma di caffè tostato, fino ai cocktail serali d'autore, cerchiamo l'eccellenza.
                 </p>
                 <div style="flex-shrink: 0; width: 300px; height: 400px; border: 1px solid var(--border-color); padding: 1rem; position: relative;">
-                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80&w=600" alt="Interior" style="width: 100%; height: 100%; object-fit: cover; filter: grayscale(100%) contrast(1.2);">
+                    <img src="static/images/interior_bar.png" alt="Interni del locale" style="width: 100%; height: 100%; object-fit: cover; filter: grayscale(100%) contrast(1.2);">
                     <div style="position: absolute; bottom: 2rem; left: -2rem; background: var(--bg-color); padding: 1rem;">
-                        <span class="serif-italic" style="font-size: 1.5rem;">Est. 2026</span>
+                        <span class="serif-italic" style="font-size: 1.5rem;">Dal 2026</span>
                     </div>
                 </div>
             </div>
@@ -122,19 +60,26 @@
     </main>
 
     <footer>
-        <div>
-            <p><strong>Address</strong><br><br>Via Roma, 45<br>00100 Roma (RM)</p>
-        </div>
-        <div style="text-align: right;">
-            <p><strong>Telephone</strong><br><br><span style="font-family: var(--font-serif); font-size: 1.5rem;">+39 06 1234567</span></p>
+        <div class="footer-grid container">
+            <div>
+                <h3 class="logo" style="margin-bottom: 1.5rem;">Bar Passione</h3>
+                <p style="color: var(--text-secondary); max-width: 250px; line-height: 1.6;">L'eccellenza del gusto e dell'estetica, fusi in un'unica esperienza sensoriale indimenticabile.</p>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 1.5rem; color: var(--text-primary); font-family: var(--font-serif); font-size: 1.2rem; font-style: italic;">Contatti</h4>
+                <p style="color: var(--text-secondary); line-height: 2;">Via Roma, 45<br>00100 Roma (RM)<br>+39 06 1234567<br>info@barpassione.it</p>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 1.5rem; color: var(--text-primary); font-family: var(--font-serif); font-size: 1.2rem; font-style: italic;">Orari</h4>
+                <p style="color: var(--text-secondary); line-height: 2;">Aperti tutti i giorni<br>dalle 18:00 alle 02:00</p>
+            </div>
         </div>
         
-        <div class="footer-bottom">
+        <div class="footer-bottom container">
             <div>&copy; 2026 Bar Passione - P.IVA 0123456789</div>
-            <div>
-                <a href="format/team.html">The Team</a> <span class="star-icon">✦</span>
-                <a href="format/promozioni.html">Promozioni</a> <span class="star-icon">✦</span>
-                <a href="format/contatti.html">Contatti</a>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
             </div>
         </div>
     </footer>

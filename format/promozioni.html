@@ -86,32 +86,34 @@
 </head>
 <body>
     <header>
+        <a href="../index.html" class="logo">Bar Passione</a>
         <div class="nav-links">
-            <a href="../index.html">Menu</a>
-            <a href="about.html">Discover</a>
+            <a href="../index.html">Home</a>
+            <a href="about.html">Scopri</a>
+            <a href="team.html">Il Team</a>
+            <a href="promozioni.html" class="active">Menù</a>
+            <a href="contatti.html" class="text-red" style="border: 1px solid var(--accent-red); padding: 0.5rem 1rem; border-radius: 20px;">Prenota</a>
         </div>
-        <a href="../index.html" class="logo">B / P</a>
-        <a href="contatti.html" class="reservations-btn">Reservation</a>
     </header>
 
     <main class="container">
         <div class="promo-header fade-up">
             <div class="star-icon" style="font-size: 2rem; margin-bottom: 1rem;">✦</div>
-            <p style="text-transform: uppercase; letter-spacing: 2px; font-size: 0.9rem; color: var(--text-secondary);">What's New Today</p>
+            <p style="text-transform: uppercase; letter-spacing: 2px; font-size: 0.9rem; color: var(--text-secondary);">Le Novità di Oggi</p>
         </div>
 
         <ul class="promo-list fade-up" style="animation-delay: 0.2s;">
             <li class="promo-item">
                 <span class="promo-index">(01)</span>
-                <span class="promo-name">Premium <span class="serif-italic">Negroni</span> ✦</span>
+                <span class="promo-name">Negroni <span class="serif-italic">Riserva</span> ✦</span>
                 <span class="promo-price">€ 12,00</span>
-                <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&q=80&w=400" alt="Drink" class="hover-img">
+                <img src="../static/images/main_drink.png" alt="Drink" class="hover-img">
             </li>
             <li class="promo-item highlight">
                 <span class="promo-index">(02)</span>
-                <span class="promo-name">Passione <span class="serif-italic">Guerilla</span> ✦</span>
+                <span class="promo-name">Passione <span class="serif-italic">Artisan</span> ✦</span>
                 <span class="promo-price">€ 15,00</span>
-                <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=400" alt="Drink" class="hover-img" style="filter: sepia(1) hue-rotate(-50deg) saturate(3);">
+                <img src="../static/images/main_drink.png" alt="Drink" class="hover-img" style="filter: sepia(1) hue-rotate(-50deg) saturate(3);">
             </li>
             <li class="promo-item">
                 <span class="promo-index">(03)</span>
@@ -125,6 +127,31 @@
             </li>
         </ul>
     </main>
+
+    <footer>
+        <div class="footer-grid container">
+            <div>
+                <h3 class="logo" style="margin-bottom: 1.5rem;">Bar Passione</h3>
+                <p style="color: var(--text-secondary); max-width: 250px; line-height: 1.6;">L'eccellenza del gusto e dell'estetica, fusi in un'unica esperienza sensoriale indimenticabile.</p>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 1.5rem; color: var(--text-primary); font-family: var(--font-serif); font-size: 1.2rem; font-style: italic;">Contatti</h4>
+                <p style="color: var(--text-secondary); line-height: 2;">Via Roma, 45<br>00100 Roma (RM)<br>+39 06 1234567<br>info@barpassione.it</p>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 1.5rem; color: var(--text-primary); font-family: var(--font-serif); font-size: 1.2rem; font-style: italic;">Orari</h4>
+                <p style="color: var(--text-secondary); line-height: 2;">Aperti tutti i giorni<br>dalle 18:00 alle 02:00</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom container">
+            <div>&copy; 2026 Bar Passione - P.IVA 0123456789</div>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+            </div>
+        </div>
+    </footer>
     <script src="../static/js/main.js"></script>
 </body>
 </html>

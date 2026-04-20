@@ -11,6 +11,8 @@
             grid-template-columns: 1fr 1fr;
             min-height: 100vh;
             padding-top: 8rem;
+            align-items: center;
+            gap: 4rem;
         }
 
         .image-col {
@@ -77,38 +79,65 @@
 </head>
 <body>
     <header>
+        <a href="../index.html" class="logo">Bar Passione</a>
         <div class="nav-links">
-            <a href="../index.html">Menu</a>
-            <a href="about.html">Discover</a>
+            <a href="../index.html">Home</a>
+            <a href="about.html">Scopri</a>
+            <a href="team.html" class="active">Il Team</a>
+            <a href="promozioni.html">Menù</a>
+            <a href="contatti.html" class="text-red" style="border: 1px solid var(--accent-red); padding: 0.5rem 1rem; border-radius: 20px;">Prenota</a>
         </div>
-        <a href="../index.html" class="logo">B / P</a>
-        <a href="contatti.html" class="reservations-btn">Reservation</a>
     </header>
 
     <main class="container">
         <div class="split-layout">
             <div class="image-col fade-up">
                 <div class="arched-image-wrapper">
-                    <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&q=80&w=800" alt="I fondatori">
+                    <img src="../static/images/founders.png" alt="I fondatori">
                 </div>
             </div>
             <div class="text-col fade-up" style="animation-delay: 0.2s;">
-                <p style="font-family: var(--font-serif); font-size: 1.2rem; margin-bottom: 2rem; color: var(--text-secondary); letter-spacing: 1px;">THE FOUNDERS</p>
+                <p style="font-family: var(--font-serif); font-size: 1.2rem; margin-bottom: 2rem; color: var(--text-secondary); letter-spacing: 1px;">I FONDATORI</p>
                 <h1 style="font-size: 3.5rem; line-height: 1.1; margin-bottom: 2rem;">La nostra <span class="serif-italic text-red">Storia</span> e il nostro spirito.</h1>
                 <p style="max-width: 400px; color: var(--text-secondary); margin-bottom: 3rem;">
-                    Nati dall'idea di unire la tradizione italiana con l'innovazione contemporanea, i fondatori hanno plasmato Bar Passione ricercando l'eccellenza in ogni dettaglio. 
+                    Nati dall'idea audace di unire la solida tradizione culinaria italiana con una spinta verso l'innovazione contemporanea, i fondatori hanno plasmato il Bar Passione. La loro ricerca instancabile per l'eccellenza in ogni minimo dettaglio si riflette nel menù, nell'accoglienza calorosa e nell'atmosfera memorabile del locale.
                 </p>
 
                 <div class="history-box">
-                    <div class="vertical-text">Passione Spirit</div>
+                    <div class="vertical-text">Lo Spirito di Passione</div>
                     <div>
-                        <img src="https://images.unsplash.com/photo-1511690078903-71dc5a49f5e3?auto=format&fit=crop&q=80&w=400" alt="Old photo" class="history-img" style="filter: sepia(0.8) contrast(1.2);">
-                        <p style="margin-top: 1rem; font-size: 0.8rem; color: var(--text-secondary);">Torino & Milano, where it all started.<br><strong style="color: var(--text-primary);">Discover Passione.</strong></p>
+                        <img src="../static/images/interior_bar.png" alt="Foto storica" class="history-img" style="filter: sepia(0.8) contrast(1.2);">
+                        <p style="margin-top: 1rem; font-size: 0.8rem; color: var(--text-secondary);">Torino & Milano, dove tutto ebbe inizio.<br><strong style="color: var(--text-primary);">Scopri Passione.</strong></p>
                     </div>
                 </div>
             </div>
         </div>
     </main>
+
+    <footer>
+        <div class="footer-grid container">
+            <div>
+                <h3 class="logo" style="margin-bottom: 1.5rem;">Bar Passione</h3>
+                <p style="color: var(--text-secondary); max-width: 250px; line-height: 1.6;">L'eccellenza del gusto e dell'estetica, fusi in un'unica esperienza sensoriale indimenticabile.</p>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 1.5rem; color: var(--text-primary); font-family: var(--font-serif); font-size: 1.2rem; font-style: italic;">Contatti</h4>
+                <p style="color: var(--text-secondary); line-height: 2;">Via Roma, 45<br>00100 Roma (RM)<br>+39 06 1234567<br>info@barpassione.it</p>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 1.5rem; color: var(--text-primary); font-family: var(--font-serif); font-size: 1.2rem; font-style: italic;">Orari</h4>
+                <p style="color: var(--text-secondary); line-height: 2;">Aperti tutti i giorni<br>dalle 18:00 alle 02:00</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom container">
+            <div>&copy; 2026 Bar Passione - P.IVA 0123456789</div>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+            </div>
+        </div>
+    </footer>
     <script src="../static/js/main.js"></script>
 </body>
 </html>

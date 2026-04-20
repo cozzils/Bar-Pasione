@@ -6,137 +6,187 @@
     <title>Bar Passione | Contatti</title>
     <link rel="stylesheet" href="../static/css/base.css">
     <style>
-        .contact-hero {
-            text-align: center;
-            padding-top: 10rem;
-            padding-bottom: 4rem;
-        }
-
-        .huge-title {
-            font-family: var(--font-serif);
-            font-size: clamp(3rem, 10vw, 10rem);
-            white-space: nowrap;
-            overflow: hidden;
-            border-bottom: 4px solid var(--accent-red);
-            display: inline-block;
-            margin: 2rem 0;
-            padding: 0 2rem;
-            line-height: 1;
-        }
-
-        .grid-container {
-            border: 1px solid var(--border-color);
+        .contact-layout {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            margin-bottom: 4rem;
+            min-height: 100vh;
+            padding-top: 10rem;
+            margin-bottom: 5rem;
         }
 
-        .grid-item {
-            padding: 3rem 2rem;
-            text-align: center;
-            border-right: 1px solid var(--border-color);
-            border-bottom: 1px solid var(--border-color);
+        .contact-form {
+            padding: 2rem 4rem 2rem 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
         }
 
-        .grid-item:nth-child(even) {
-            border-right: none;
+        .contact-form h1 {
+            font-size: 3.5rem;
+            line-height: 1.1;
+            margin-bottom: 1rem;
+            font-family: var(--font-serif);
         }
 
-        .grid-item h3 {
-            font-family: var(--font-sans);
-            font-size: 0.8rem;
+        .contact-form p {
+            color: var(--text-secondary);
+            margin-bottom: 3rem;
+            font-size: 1.1rem;
+        }
+
+        .form-group {
+            margin-bottom: 2rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-size: 0.85rem;
             text-transform: uppercase;
             letter-spacing: 1px;
-            margin-bottom: 1.5rem;
-            color: var(--text-primary);
-        }
-
-        .grid-item p, .grid-item a {
-            font-family: var(--font-sans);
-            font-size: 1.1rem;
             color: var(--text-secondary);
         }
 
-        .grid-item.highlight p, .grid-item.highlight a {
-            font-family: var(--font-serif);
-            font-size: 1.8rem;
+        .form-group input, .form-group textarea {
+            width: 100%;
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid var(--border-color);
             color: var(--text-primary);
-            font-weight: 700;
+            padding: 0.5rem 0;
+            font-family: var(--font-sans);
+            font-size: 1.1rem;
+            transition: border-color 0.3s ease;
         }
-        
-        .grid-footer {
-            grid-column: 1 / -1;
+
+        .form-group input:focus, .form-group textarea:focus {
+            outline: none;
+            border-bottom-color: var(--accent-red);
+        }
+
+        .submit-btn {
+            background: var(--text-primary);
+            color: var(--bg-color);
+            border: none;
+            padding: 1rem 3rem;
+            font-family: var(--font-sans);
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            align-self: flex-start;
+        }
+
+        .submit-btn:hover {
+            background: var(--accent-red);
+            color: var(--text-primary);
+        }
+
+        .contact-info-col {
             padding: 2rem;
             display: flex;
-            justify-content: space-between;
-            align-items: center;
-            border-bottom: 1px solid var(--border-color);
-            font-size: 0.9rem;
-            letter-spacing: 1px;
+            flex-direction: column;
+            background: rgba(255,255,255,0.02);
+            border-radius: 20px;
         }
 
-        .cta-btn {
-            background: transparent;
-            color: var(--text-primary);
-            border: none;
-            font-family: var(--font-sans);
-            font-size: 1.2rem;
-            cursor: pointer;
-            text-decoration: underline;
-            text-decoration-color: var(--accent-red);
-            text-underline-offset: 8px;
-            transition: color 0.3s ease;
+        .contact-img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 3rem;
         }
 
-        .cta-btn:hover {
-            color: var(--accent-red);
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
         }
     </style>
 </head>
 <body>
     <header>
+        <a href="../index.html" class="logo">Bar Passione</a>
         <div class="nav-links">
-            <a href="../index.html">Menu</a>
-            <a href="about.html">Discover</a>
+            <a href="../index.html">Home</a>
+            <a href="about.html">Scopri</a>
+            <a href="team.html">Il Team</a>
+            <a href="promozioni.html">Menù</a>
+            <a href="contatti.html" class="active text-red" style="border: 1px solid var(--accent-red); padding: 0.5rem 1rem; border-radius: 20px;">Prenota</a>
         </div>
-        <a href="../index.html" class="logo">B / P</a>
-        <a href="contatti.html" class="reservations-btn">Reservation</a>
     </header>
 
     <main class="container">
-        <div class="contact-hero fade-up">
-            <p style="font-size: 0.9rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 1px;">Why wait?<br>Make your reservation now<br>or place an order</p>
-            <h1 class="huge-title">ake a <span class="serif-italic">Reservation</span> No</h1>
-            <p style="font-size: 0.9rem; color: var(--text-secondary); margin: 2rem 0;">or</p>
-            <button class="cta-btn">Place an order.</button>
+        <div class="contact-layout">
+            <div class="contact-form fade-up">
+                <h1>Scrivici per <br><span class="serif-italic text-red">prenotare</span>.</h1>
+                <p>Lascia i tuoi dettagli o richiedi un tavolo per la serata.</p>
+                <form>
+                    <div class="form-group">
+                        <label>Il tuo nome</label>
+                        <input type="text" placeholder="Mario Rossi">
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="mario@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Messaggio</label>
+                        <textarea rows="4" placeholder="Vorrei prenotare un tavolo per 2 persone..."></textarea>
+                    </div>
+                    <button type="button" class="submit-btn">Invia</button>
+                </form>
+            </div>
+            <div class="contact-info-col fade-up" style="animation-delay: 0.2s;">
+                <img src="../static/images/interior_bar.png" alt="Bar Interior" class="contact-img">
+                <div class="info-grid">
+                    <div>
+                        <h4 style="margin-bottom: 0.5rem; font-family: var(--font-serif); font-style: italic;">Indirizzo</h4>
+                        <p style="color: var(--text-secondary);">Via Roma, 45<br>00100 Roma (RM)</p>
+                    </div>
+                    <div>
+                        <h4 style="margin-bottom: 0.5rem; font-family: var(--font-serif); font-style: italic;">Telefono</h4>
+                        <p style="color: var(--text-secondary);">+39 06 1234567</p>
+                    </div>
+                    <div>
+                        <h4 style="margin-bottom: 0.5rem; font-family: var(--font-serif); font-style: italic;">Orari</h4>
+                        <p style="color: var(--text-secondary);">Aperti tutti i giorni<br>dalle 18:00 alle 02:00</p>
+                    </div>
+                    <div>
+                        <h4 style="margin-bottom: 0.5rem; font-family: var(--font-serif); font-style: italic;">Social</h4>
+                        <p style="color: var(--text-secondary);">@barpassione<br>fb.com/barpassione</p>
+                    </div>
+                </div>
+            </div>
         </div>
+    </main>
 
-        <div class="grid-container fade-up" style="animation-delay: 0.2s;">
-            <div class="grid-item" style="grid-column: 1 / 2;">
-                <h3>Open every day</h3>
+    <footer>
+        <div class="footer-grid container">
+            <div>
+                <h3 class="logo" style="margin-bottom: 1.5rem;">Bar Passione</h3>
+                <p style="color: var(--text-secondary); max-width: 250px; line-height: 1.6;">L'eccellenza del gusto e dell'estetica, fusi in un'unica esperienza sensoriale indimenticabile.</p>
             </div>
-            <div class="grid-item" style="grid-column: 2 / -1;">
-                <p>7/7 at lunch and 18.00 — 23.00</p>
+            <div>
+                <h4 style="margin-bottom: 1.5rem; color: var(--text-primary); font-family: var(--font-serif); font-size: 1.2rem; font-style: italic;">Contatti</h4>
+                <p style="color: var(--text-secondary); line-height: 2;">Via Roma, 45<br>00100 Roma (RM)<br>+39 06 1234567<br>info@barpassione.it</p>
             </div>
-            <div class="grid-item" style="grid-column: 1 / 2; grid-template-columns: repeat(3, 1fr) /* override will apply child layout here */">
-                <h3>Address</h3>
-                <p>Via Roma, 45<br>00100 Roma (RM)</p>
-            </div>
-            <div class="grid-item highlight" style="grid-column: 2 / 3;">
-                <h3>Telephone</h3>
-                <p>06 1234567</p>
-            </div>
-            <div class="grid-item" style="grid-column: 3 / -1;">
-                <h3>Mail</h3>
-                <p>info@barpassione.it</p>
+            <div>
+                <h4 style="margin-bottom: 1.5rem; color: var(--text-primary); font-family: var(--font-serif); font-size: 1.2rem; font-style: italic;">Orari</h4>
+                <p style="color: var(--text-secondary); line-height: 2;">Aperti tutti i giorni<br>dalle 18:00 alle 02:00</p>
             </div>
         </div>
         
-        <!-- Let's fix the grid layout to match the reference exactly:
-             Row 1: 2 cols
-             Row 2: 3 cols (Address, Telephone, Mail)
-         -->
-    </main>
+        <div class="footer-bottom container">
+            <div>&copy; 2026 Bar Passione - P.IVA 0123456789</div>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+            </div>
+        </div>
+    </footer>
     <script src="../static/js/main.js"></script>
 </body>
 </html>
